@@ -1,0 +1,176 @@
+/* 기본 설정 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Apple SD Gothic Neo", "Pretendard", sans-serif;
+  background: linear-gradient(180deg, #e8f7ff 0%, #f5fbff 100%);
+  color: #1a3a4a;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* 앱 전체 너비 (모바일 우선) */
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px 32px;
+}
+
+/* 상단 헤더 */
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  font-size: 1.75rem;
+  color: #0d6e9e;
+  margin-bottom: 6px;
+}
+
+.header-desc {
+  font-size: 1rem;
+  color: #5a8a9e;
+}
+
+/* 카드 공통 스타일 */
+.form-card,
+.list-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(13, 110, 158, 0.1);
+  margin-bottom: 20px;
+}
+
+.form-title,
+.list-title {
+  font-size: 1.2rem;
+  color: #0d6e9e;
+  margin-bottom: 16px;
+}
+
+/* 입력 필드 */
+.field {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.field-label {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a3a4a;
+  margin-bottom: 8px;
+}
+
+.field input {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 14px 16px;
+  border: 2px solid #b8dff0;
+  border-radius: 14px;
+  background: #f8fdff;
+  color: #1a3a4a;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* 입력창을 눌렀을 때 */
+.field input:focus {
+  border-color: #3db8e8;
+}
+
+/* 날짜 입력창도 터치하기 쉽게 */
+.field input[type="date"] {
+  min-height: 52px;
+}
+
+/* 등록 버튼 (손가락으로 누르기 쉬운 크기) */
+.submit-btn {
+  width: 100%;
+  margin-top: 4px;
+  padding: 16px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #3db8e8, #0d9ed4);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  min-height: 56px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.submit-btn:active {
+  transform: scale(0.98);
+}
+
+/* 빈 목록 안내 문구 */
+.empty-message {
+  text-align: center;
+  color: #7aa8bc;
+  font-size: 1rem;
+  padding: 12px 0;
+}
+
+.empty-message.hidden {
+  display: none;
+}
+
+/* 식품 목록 */
+.food-list {
+  list-style: none;
+}
+
+.food-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #f0faff;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  border: 2px solid #d4eff9;
+}
+
+.food-item:last-child {
+  margin-bottom: 0;
+}
+
+.food-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a3a4a;
+}
+
+.food-date {
+  font-size: 0.95rem;
+  color: #0d6e9e;
+  white-space: nowrap;
+}
+
+/* 유통기한이 가까우면 빨간색으로 표시 */
+.food-date.soon {
+  color: #e05a5a;
+  font-weight: 700;
+}
+
+/* 작은 화면에서도 글자가 잘 보이게 */
+@media (max-width: 360px) {
+  .food-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

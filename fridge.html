@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내 냉장고</title>
+  <link rel="stylesheet" href="fridge.css">
+</head>
+<body>
+  <div class="app">
+    <!-- 앱 상단 제목 -->
+    <header class="header">
+      <span class="header-icon" aria-hidden="true">🧊</span>
+      <h1>내 냉장고</h1>
+      <p class="header-desc">식품을 등록하고 유통기한을 확인해요!</p>
+    </header>
+
+    <!-- 식품 등록 입력 폼 -->
+    <section class="form-card">
+      <h2 class="form-title">식품 등록하기</h2>
+
+      <form id="foodForm">
+        <!-- 식품명 입력 -->
+        <label class="field" for="foodName">
+          <span class="field-label">식품명</span>
+          <input
+            id="foodName"
+            type="text"
+            placeholder="예) 우유, 사과"
+            autocomplete="off"
+            required
+          >
+        </label>
+
+        <!-- 유통기한 입력 -->
+        <label class="field" for="expiryDate">
+          <span class="field-label">유통기한</span>
+          <input
+            id="expiryDate"
+            type="date"
+            required
+          >
+        </label>
+
+        <!-- 등록 버튼 -->
+        <button class="submit-btn" type="submit">등록</button>
+      </form>
+    </section>
+
+    <!-- 등록한 식품 목록 -->
+    <section class="list-card">
+      <h2 class="list-title">냉장고 안 식품</h2>
+      <p id="emptyMessage" class="empty-message">아직 등록한 식품이 없어요.</p>
+      <ul id="foodList" class="food-list"></ul>
+    </section>
+  </div>
+
+  <script src="fridge.js"></script>
+</body>
+</html>

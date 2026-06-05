@@ -1,0 +1,120 @@
+/* 전체 페이지 기본 스타일 */
+* {
+  /* 모든 요소의 여백과 패딩을 0으로 초기화 */
+  margin: 0;
+  padding: 0;
+  /* padding, border를 너비 계산에 포함 */
+  box-sizing: border-box;
+}
+
+body {
+  /* 배경 그라데이션 */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* 글꼴 설정 */
+  font-family: "Pretendard", "Apple SD Gothic Neo", sans-serif;
+  /* 화면 전체 높이 사용 */
+  min-height: 100vh;
+  /* 내용을 화면 중앙에 배치 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* 글자 색상 */
+  color: #333;
+}
+
+/* 메인 카드 컨테이너 */
+.container {
+  background-color: #ffffff;
+  /* 둥근 모서리 */
+  border-radius: 16px;
+  /* 그림자 효과 */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  /* 안쪽 여백 */
+  padding: 40px;
+  /* 최대 너비 제한 */
+  max-width: 480px;
+  width: 90%;
+  /* 텍스트 가운데 정렬 */
+  text-align: center;
+}
+
+/* 메인 제목 스타일 */
+h1 {
+  font-size: 1.8rem;
+  color: #4a3f8c;
+  margin-bottom: 32px;
+}
+
+/* 프로필, 목표 섹션 공통 스타일 */
+.profile,
+.goal {
+  margin-bottom: 24px;
+}
+
+/* "이름", "목표" 같은 작은 라벨 */
+.label {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+/* 이름 텍스트 */
+.name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* 목표 텍스트 */
+.goal-text {
+  font-size: 1.2rem;
+  color: #5b4bb4;
+  font-weight: 600;
+}
+
+/* 버튼 스타일 */
+button {
+  /* 배경색 */
+  background-color: #667eea;
+  /* 글자색 */
+  color: #fff;
+  /* 테두리 제거 */
+  border: none;
+  /* 둥근 모서리 */
+  border-radius: 8px;
+  /* 안쪽 여백 */
+  padding: 12px 28px;
+  /* 글자 크기 */
+  font-size: 1rem;
+  /* 마우스 커서를 손가락 모양으로 */
+  cursor: pointer;
+  /* 부드러운 색상 전환 효과 */
+  transition: background-color 0.3s ease;
+  margin-top: 8px;
+}
+
+/* 버튼에 마우스를 올렸을 때 */
+button:hover {
+  background-color: #5a6fd6;
+}
+
+/* 버튼을 클릭했을 때 */
+button:active {
+  background-color: #4e5fc4;
+}
+
+/* 인사 메시지 영역 */
+.message {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #f0f0ff;
+  border-radius: 8px;
+  color: #4a3f8c;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* 숨김 클래스: 이 클래스가 있으면 요소가 보이지 않음 */
+.hidden {
+  display: none;
+}
